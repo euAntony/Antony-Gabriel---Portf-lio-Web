@@ -1,5 +1,4 @@
-/* Antony — portfólio front-end
-   Paleta: grafite profundo, branco suave e azul elétrico.*/
+/* Paleta: grafite profundo, branco suave e azul elétrico.*/
 
 :root {
   --bg: #080b14;
@@ -470,6 +469,79 @@ img {
   .contact-dialog[open] {
     animation: none;
   }
+}
+
+/* Currículo */
+
+.hero-curriculo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 22px;
+}
+
+.curriculo-intro {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.curriculo-intro i {
+    color: #8ba5ff;
+    font-size: 15px;
+}
+
+.curriculo-opcoes {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    font-size: 13px;
+}
+
+.curriculo-opcoes strong {
+    color: #cbd5e1;
+    font-weight: 600;
+}
+
+.curriculo-opcoes a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #8ba5ff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.curriculo-opcoes a:hover {
+    color: #ffffff;
+}
+
+.curriculo-opcoes a i {
+    font-size: 12px;
+}
+
+.curriculo-dot {
+    color: #64748b;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .hero-curriculo {
+        gap: 8px;
+    }
+
+    .curriculo-intro {
+        font-size: 12px;
+    }
+
+    .curriculo-opcoes {
+        gap: 7px;
+        font-size: 12px;
+    }
 }
 
 .hero-meta {
